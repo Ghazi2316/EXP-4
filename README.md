@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | Mohamed Fatheen| **Reg. No.:** | 26006890|
+| **Name:** | Mir Mohammed Ghazi Abbas | **Reg. No.:** | 26010996 |
 |---|---|---|---|
 | **Date:** |24/11/2026 | **Batch / Section:** |26ODJ102 |
 
